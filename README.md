@@ -2,19 +2,20 @@
 A collaborative Data Science project focused on waste image classification using Computer Vision.
 # GELAR RASA 2026 – Waste Image Classification
 
-A collaborative Data Science project focused on waste image classification using Computer Vision.
+A collaborative Data Science competition project focused on waste image classification using Computer Vision.
 
 ## Project Overview
 
-GELAR RASA 2026 is a Data Science competition project that explores image classification to identify different types of waste.
+GELAR RASA 2026 is a collaborative project that explores the application of Computer Vision for classifying different types of waste through image data.
 
-The project focuses on classifying waste images into eight categories to support waste identification and management.
+The project aims to identify waste categories using image classification techniques, covering eight different types of waste.
 
 ## Project Objectives
 
-- Explore the application of Computer Vision for waste classification.
-- Develop an image classification approach for multiple waste categories.
-- Analyze challenges in image-based waste recognition.
+- Explore the application of Computer Vision in waste classification.
+- Understand the challenges of multi-class image classification.
+- Analyze image data and document the project methodology.
+- Explore how technology can support waste identification.
 
 ## Waste Categories
 
@@ -31,13 +32,17 @@ The project covers eight waste categories:
 
 ## Dataset Overview
 
-- Training images: 1,920
-- Test images: 480 unlabeled images
-- Task: Multi-class image classification
+| Dataset | Number of Images |
+|---|---:|
+| Training Images | 1,920 |
+| Test Images | 480 |
+| Total | 2,400 |
+
+The test images are unlabeled.
 
 ## Challenges
 
-Some challenges encountered during the project included:
+Some challenges considered during the project include:
 
 - Image noise and variations in image quality.
 - Diverse image backgrounds.
@@ -46,9 +51,9 @@ Some challenges encountered during the project included:
 ## Tools & Technologies
 
 - Python
+- Jupyter Notebook
 - Computer Vision
 - Image Classification
-- Jupyter Notebook
 
 ## My Contribution
 
@@ -57,7 +62,27 @@ Some challenges encountered during the project included:
 My primary contributions included:
 
 - Preparing the project background and objectives.
-- Developing the written methodology documentation.
+- Documenting the project methodology.
 - Contributing to analytical discussions and interpretation.
-- Supporting the preparation of the final project report.
+- Supporting the preparation of project documentation and reporting.
+
+The coding and notebook implementation were primarily handled by another team member, with additional assistance from me.
+
+## Project Files
+
+| Resource | Description |
+|---|---|
+| [Jupyter Notebook](notebooks/gelar-rasa-waste-classification.ipynb) | Project notebook |
+| [Project Report](reports/gelar-rasa-project-report.pdf) | Project documentation |
+
+## Project Information
+
+- Project Name: GELAR RASA 2026
+- Project Field: Data Science
+- Focus: Computer Vision
+- Project Type: Collaborative Competition Project
+
+---
+
+*This project is part of my Data Science learning portfolio.*
 
